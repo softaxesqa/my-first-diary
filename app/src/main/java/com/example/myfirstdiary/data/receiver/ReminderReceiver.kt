@@ -5,6 +5,7 @@ import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.util.Log
 import androidx.core.app.NotificationCompat
 import com.example.myfirstdiary.MainActivity
 import com.example.myfirstdiary.R
@@ -88,6 +89,13 @@ class ReminderReceiver : BroadcastReceiver() {
 
     }
 }}
+
+
+
+
+fun abc(){
+    Log.d("msg","Ma ny yeah change kia ")
+}
 
 
 
